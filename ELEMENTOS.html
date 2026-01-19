@@ -35,6 +35,29 @@
             </p>
           </div>
 
+          <div class="flex flex-wrap gap-3 items-center">
+            <button
+              id="btn1"
+              class="px-5 py-2.5 rounded-xl font-semibold text-white bg-gradient-to-r from-blue-500 to-indigo-600 shadow-md shadow-blue-500/30 hover:shadow-lg hover:shadow-blue-500/40 hover:-translate-y-0.5 active:translate-y-0 transition"
+            >
+              BTN 1
+            </button>
+
+            <button
+              id="btn2"
+              class="px-5 py-2.5 rounded-xl font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 shadow-md shadow-emerald-500/30 hover:shadow-lg hover:shadow-emerald-500/40 hover:-translate-y-0.5 active:translate-y-0 transition"
+            >
+              BTN 2
+            </button>
+
+            <button
+              id="btn3"
+              class="px-5 py-2.5 rounded-xl font-semibold text-white bg-gradient-to-r from-rose-500 to-pink-600 shadow-md shadow-rose-500/30 hover:shadow-lg hover:shadow-rose-500/40 hover:-translate-y-0.5 active:translate-y-0 transition"
+            >
+              BTN 3
+            </button>
+          </div>
+
           <div class="relative col-span-2  rounded-2xl border border-slate-800 bg-slate-950/80 shadow-xl">
             <!-- Conteúdo da “tela” (substitua pelo que quiser) -->
             <div class="p-4 md:p-6 lg:p-8">
@@ -63,6 +86,9 @@
                   #### criando ELEMENTOS ####
 
                   <div class="classDiv" id="div_4"></div>
+
+                  <hr>
+                  #### EVENTOS ####
 
                 </div>
 
@@ -154,9 +180,34 @@
     div_4.appendChild(lista);
 
 
+    // ######################################################################################################
+    // #### EVENTOS ####
+    enunciado("EVENTOS");
 
+    const exemploEvento = ()=>{
+      alert("evento");
+    };
 
+    var cor = true;       
+    const trocarCorFundo = ()=>{
+      const body = document.getElementsByTagName("body")[0]; 
+      if(cor){
+        body.classList.remove("bg-slate-950");
+        body.classList.add("bg-red-500");
+      }else{        
+        body.classList.remove("bg-red-500");
+        body.classList.add("bg-slate-950");
+      }
+      cor = !cor;      
+    };
 
+    const recarregarPagina = ()=>{
+      location.reload();
+    };
+
+    document.querySelector("#btn1").addEventListener("click",exemploEvento);
+    document.querySelector("#btn2").addEventListener("click",trocarCorFundo);
+    document.querySelector("#btn3").addEventListener("click", recarregarPagina);
 
 
   </script>
