@@ -86,16 +86,21 @@
     }
 
   // ######################################################################################################
-  // #### elementos dom ####
+  // #### elementos DOM ####
   // ######################################################################################################
   
   // ######################################################################################################
-  // ####  ####
-    enunciado("");
+  // #### WINDOW ####
+    enunciado("WINDOW");
 
-
-    
+    window.confirm("DESEJA REALMENTE CONFIRMAR?");
+    window.alert("ERRO AO TENTAR ACESSAR");
   
+    let nome      = window.prompt("qual é seu nome? ");
+    let sobrenome = window.prompt("qual é seu sobrenome? ");
+
+    window.alert(`seu nome completo é: ${nome} ${sobrenome}`);
+
   </script>
 
 </body>
