@@ -43,15 +43,19 @@
                 
                 
                 <div class="text-center space-y-2 shrink-0">
-                  <div class="text-[0.7rem] uppercase tracking-[0.25em] text-slate-400">
-                    DOM
-                  </div>
-                  <p class="text-sm md:text-base text-slate-100">
-                    DOM
-                  </p>
-                  <p class="text-xs text-slate-500">
-                    DOM
-                  </p>
+
+                  <ul>
+                    <li id="li1">lista 1</li>
+                    <li id="li2">lista 2</li>
+                    <li id="li3">lista 3</li>
+                  </ul>
+
+                  <div id="div_0"></div>
+
+                  <div class="classDiv" id="div_2">mensagem 1</div>
+                  <div class="classDiv" id="div_3">mensagem 2</div>
+                  <div class="classDiv" id="div_3">mensagem 3</div>
+
                 </div>
 
        
@@ -91,15 +95,43 @@
   
   // ######################################################################################################
   // #### WINDOW ####
-    enunciado("WINDOW");
+    // enunciado("WINDOW");
 
-    window.confirm("DESEJA REALMENTE CONFIRMAR?");
-    window.alert("ERRO AO TENTAR ACESSAR");
+    // window.confirm("DESEJA REALMENTE CONFIRMAR?");
+    // window.alert("ERRO AO TENTAR ACESSAR");
   
-    let nome      = window.prompt("qual é seu nome? ");
-    let sobrenome = window.prompt("qual é seu sobrenome? ");
+    // let nome      = window.prompt("qual é seu nome? ");
+    // let sobrenome = window.prompt("qual é seu sobrenome? ");
 
-    window.alert(`seu nome completo é: ${nome} ${sobrenome}`);
+    // window.alert(`seu nome completo é: ${nome} ${sobrenome}`);
+
+    // ######################################################################################################
+    // #### ENCONTRANDO ELEMENTOS ####
+    enunciado("ENCONTRANDO ELEMENTOS");
+
+    // getElementsByTagName
+    let el1 = document.getElementsByTagName('li')[0];
+    el1.style.color = "red"
+
+
+    // getElementById
+    document.getElementById("li2").style.color = "green";
+    document.getElementById("li3").innerText   = "trocando texto";
+
+    let div = document.getElementById("div_0");
+    div.innerHTML = "<p style='color:blue'> adicionando html na div </p>"
+
+    // querySelectorAll
+    let divs = document.querySelectorAll(".classDiv");
+    divs[0].style.color = "red";
+    
+    document.querySelectorAll(".classDiv")[2].style.color = "yellow";
+    
+  
+
+
+
+
 
   </script>
 
