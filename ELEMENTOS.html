@@ -44,6 +44,9 @@
                 
                 <div class="text-center space-y-2 shrink-0">
 
+                  <hr>
+                  #### ENCONTRANDO ELEMENTOS ####
+                  
                   <ul>
                     <li id="li1">lista 1</li>
                     <li id="li2">lista 2</li>
@@ -55,6 +58,11 @@
                   <div class="classDiv" id="div_2">mensagem 1</div>
                   <div class="classDiv" id="div_3">mensagem 2</div>
                   <div class="classDiv" id="div_3">mensagem 3</div>
+
+                  <hr>
+                  #### criando ELEMENTOS ####
+
+                  <div class="classDiv" id="div_4"></div>
 
                 </div>
 
@@ -127,7 +135,25 @@
     
     document.querySelectorAll(".classDiv")[2].style.color = "yellow";
     
-  
+    // ######################################################################################################
+    // #### criando ELEMENTOS ####
+    enunciado("criando ELEMENTOS");
+
+    let valores = ["val 1", "val 2", "val 3"];
+
+    let div_4 = document.querySelector("#div_4");
+
+    let lista = document.createElement("ul");
+
+    for(let x=0; x<valores.length; x++){
+      let li       = document.createElement("li");
+      li.innerText = valores[x];
+      lista.appendChild(li);
+    }
+
+    div_4.appendChild(lista);
+
+
 
 
 
